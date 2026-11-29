@@ -400,6 +400,13 @@ h1, h2, h3 {
   display: inline-block;
   margin-top: .9rem;
 }
+.short-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  margin-top: .9rem;
+}
+.short-links .text-link { margin-top: 0; }
 .meta {
   color: var(--muted);
   font-size: .9rem;
