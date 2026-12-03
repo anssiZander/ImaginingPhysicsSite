@@ -19,4 +19,7 @@ focused embedded demonstrations and a separate full applet.
 
 ## License and Credit
 
-This project is released under the MIT License. Copyright (c) 2026 anssiZander. See `LICENSE` for the full license text.
+The simulation source code authored by anssiZander in this directory is released
+under the [MIT License](LICENSE). Copyright (c) 2026 anssiZander.
+All rights are reserved in original prose and media alongside the demo or
+embedded in it. See the [site copyright notice](../LICENSE).
